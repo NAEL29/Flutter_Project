@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "78135183231",
+    "project_id": "dress-d5b25",
+    "storage_bucket": "dress-d5b25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78135183231:android:b8eee659629b2619dabc4a",
+        "android_client_info": {
+          "package_name": "Flutter.Firebaseproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYpdAaLcPjJ3qSvVydqb-_C2a3ozajyM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
